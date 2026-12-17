@@ -4,7 +4,7 @@
 An interactive Tableau dashboard analyzing road accidents, casualties, vehicles involved, and key risk factors—including severity, weather, lighting, road type, surface conditions, speed limits, time patterns, and geographic distribution across 3,07,973 recorded accidents.
 
 ## Dashboard Preview
-![Road Accident Analysis Dashboard](road-accident-dashboard.jpg)
+![Road Accident Analysis Dashboard](road-accident-dashboard.png)
 
 ## Key Performance Indicators (KPIs)
 * **Total Accidents:** 3,07,973
