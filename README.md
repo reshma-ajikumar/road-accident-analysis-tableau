@@ -29,3 +29,8 @@ An interactive Tableau dashboard analyzing road accidents, casualties, vehicles 
 
 ## Tools Used
 * **Tableau Desktop** (Data Visualization, Calculated Fields, Interactive Filtering, Geospatial Mapping)
+
+  ## Data Source & Workbook Note
+* **Data Source:** Road Accident dataset from **Kaggle** (`Road Accident Data.xlsx`, 307,973 records across 23 columns covering **2021–2022**).
+* **Why the Raw File Isn't Uploaded:** The Excel workbook is 36.65 MB, which exceeds GitHub's 25 MB browser upload limit.
+* **Opening the Workbook:** Because `Road-Accident-Tableau.twb` does not embed the underlying data, Tableau Desktop will prompt you to reconnect to the Kaggle dataset if you open it locally. You can explore the full dashboard layout and insights in the preview image above.
